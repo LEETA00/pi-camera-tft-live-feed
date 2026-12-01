@@ -1,0 +1,4 @@
+adafruit-circuitpython-rgb-display
+Pillow
+numpy
+# picamera2 is installed via apt (sudo apt install -y python3-picamera2), not pip
